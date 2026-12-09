@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "How To Build A Desktop Workspace Shell"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "How To Build A Desktop Workspace Shell"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Workspace Shell"
+    }
+  ]
+}
